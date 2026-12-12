@@ -14,3 +14,4 @@ function element(tag, text = "") {
 function link(text, href) {
   const node = element("a", text);
   node.href = href;
+  return node;
