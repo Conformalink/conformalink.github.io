@@ -38,3 +38,4 @@ function relationshipList(record, interactions, records) {
     const drug = records.get("#drug/" + edge.drug);
     const protein = records.get("#protein/" + edge.protein);
     const item = element("li");
+    const title = element("p");
