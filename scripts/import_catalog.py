@@ -1,0 +1,1 @@
+"""Generate static catalog snapshots from the source files in DATA-SOURCES.md."""
