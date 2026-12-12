@@ -88,6 +88,7 @@ function structureSection(record, media) {
   }
   block.append(list);
   if (record.structureDirectory) block.append(link("Browse all structures mapped by RCSB", record.structureDirectory));
+  if (media?.simulation) {
   if (record.motion) {
     const details = element("details");
     const figure = element("figure");
