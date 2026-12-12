@@ -91,3 +91,4 @@ for row in details:
         continue
     drug = drugs[ligand]["id"]
     protein = next(iter(matches))
+    is_primary = (ligand, target) in primary
