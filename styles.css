@@ -32,6 +32,7 @@ a { color: inherit; text-decoration: none; }
 .theme-toggle { gap: .55rem; background: transparent; color: var(--ink); border: 0; padding-inline: .2rem; cursor: pointer; }
 .theme-toggle[hidden] { display: none; }
 .theme-track { position: relative; display: inline-block; flex: none; width: 2.45rem; height: 1.4rem; border-radius: 999px; background: #61728b; }
+.theme-track::after { content: ""; position: absolute; inset: .18rem auto .18rem .18rem; aspect-ratio: 1; background: #fff; border-radius: 50%; }
 .hero { min-height: clamp(29rem, 67vh, 43rem); color: #fff; background: linear-gradient(90deg, #0b1429f5 0%, #0b1429c9 46%, #0b142977 100%), url("assets/lab.webp") center 52% / cover; }
 .hero-content { padding-block: clamp(4rem, 10vw, 8rem); }
 .hero h1, .feature h2, .next h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: -.045em; }
