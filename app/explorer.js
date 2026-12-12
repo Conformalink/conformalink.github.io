@@ -85,3 +85,4 @@ function structureSection(record) {
       if (details.open) image.src = "../assets/cyp2d6-flex.gif";
       else image.removeAttribute("src");
     });
+    details.append(element("summary", "Play flex animation"), figure);
