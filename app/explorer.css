@@ -26,3 +26,4 @@
 .record .evidence { color: var(--muted); font-size: .88rem; }
 .record .evidence a { color: var(--ink); }
 .record .badge { display: inline-block; border: 1px solid var(--line); border-radius: .25rem; padding: .1rem .4rem; margin-bottom: .4rem; font-weight: 750; }
+.record summary { cursor: pointer; margin-top: .8rem; }
