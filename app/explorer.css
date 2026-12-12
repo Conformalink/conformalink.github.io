@@ -1,2 +1,3 @@
 .explorer { padding-block: clamp(2.5rem, 7vw, 5.2rem); }
 .explorer-intro h1, .record h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.08; letter-spacing: -.045em; overflow-wrap: anywhere; }
+.explorer-intro h1 { font-size: clamp(2.65rem, 7vw, 5rem); }
