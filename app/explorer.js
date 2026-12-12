@@ -153,3 +153,4 @@ async function start() {
     if (category.value) kind.value = "Drug";
     renderResults();
   });
+  kind.addEventListener("change", () => {
