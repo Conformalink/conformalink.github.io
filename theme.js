@@ -19,3 +19,4 @@
       try { localStorage.setItem("conformalink-theme", savedTheme); } catch {}
       apply();
     });
+  });
