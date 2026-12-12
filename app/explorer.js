@@ -148,3 +148,4 @@ async function start() {
     event.preventDefault();
     results.querySelector("a")?.click();
   });
+  query.addEventListener("input", renderResults);
