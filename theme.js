@@ -10,3 +10,4 @@
   };
   apply();
   preference.addEventListener("change", apply);
+  document.addEventListener("DOMContentLoaded", () => {
