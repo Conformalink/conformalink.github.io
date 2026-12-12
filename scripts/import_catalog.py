@@ -99,3 +99,4 @@ for row in details:
 assert len({row["id"] for row in proteins}) == len(proteins)
 assert len({row["id"] for row in drugs.values()}) == len(drugs)
 assert {drug for drug, _ in edges} <= {row["id"] for row in drugs.values()}
+assert {protein for _, protein in edges} <= {row["id"] for row in proteins}
