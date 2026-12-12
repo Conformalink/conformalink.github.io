@@ -128,3 +128,4 @@ async function start() {
         (!category.value || (record.type === "Drug" && liverTox[record.id]?.category === category.value)) &&
         fields.some((field) => normalize(field).includes(term));
     });
+    results.replaceChildren(...matching.map((record) => {
