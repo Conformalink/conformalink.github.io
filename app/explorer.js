@@ -91,3 +91,4 @@ function structureSection(record) {
   return block;
 }
 
+function showRecord(record, interactions, records, liverTox, moveFocus) {
