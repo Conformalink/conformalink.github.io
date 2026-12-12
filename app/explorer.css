@@ -37,3 +37,4 @@
 .explorer-intro .catalog-scope { font-size: .88rem; }
 .more-results { margin-top: .6rem; padding-inline: .75rem; border: 1px solid var(--line); }
 .record section > figure { margin-bottom: .85rem; }
+.record figure > img { display: block; max-width: 100%; height: auto; border-radius: .4rem; }
