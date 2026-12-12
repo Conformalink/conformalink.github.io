@@ -1,2 +1,3 @@
 [
   {"drug":"dextromethorphan","protein":"cyp2d6","relationship":"Metabolized by","detail":"CYP2D6 converts dextromethorphan to dextrorphan by removing a methyl group from oxygen.","source":"https://pubmed.ncbi.nlm.nih.gov/7826826/","sourceLabel":"Human liver study"},
+  {"drug":"dextromethorphan","protein":"cyp3a4","relationship":"Metabolized by","detail":"CYP3A4 contributes to a second route that produces 3-methoxymorphinan.","source":"https://pubmed.ncbi.nlm.nih.gov/9811160/","sourceLabel":"Human liver study"},
