@@ -70,6 +70,7 @@ function structureSection(record, media) {
   const block = section("Structure & motion");
   if (media) {
     const figure = element("figure");
+    const image = element("img");
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
