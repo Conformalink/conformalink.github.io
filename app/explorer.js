@@ -75,6 +75,7 @@ function structureSection(record, media) {
     image.alt = media.caption;
     image.width = 720;
     image.height = 480;
+    const caption = element("figcaption", media.caption + " ");
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
