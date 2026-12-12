@@ -76,3 +76,4 @@ function structureSection(record) {
   if (record.motion) {
     const details = element("details");
     const figure = element("figure");
+    const image = element("img");
