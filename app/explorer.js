@@ -17,3 +17,4 @@ function link(text, href) {
   return node;
 }
 
+const recordHash = ({ type, id }) => "#" + type.toLowerCase() + "/" + id;
