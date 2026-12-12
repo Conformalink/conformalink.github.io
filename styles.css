@@ -36,3 +36,4 @@ a { color: inherit; text-decoration: none; }
 .hero-content { padding-block: clamp(4rem, 10vw, 8rem); }
 .hero h1, .feature h2, .next h2 { font-family: Georgia, serif; font-weight: 500; letter-spacing: -.045em; }
 .hero h1 { max-width: 13ch; font-size: clamp(3rem, 7vw, 6.35rem); line-height: .98; text-wrap: balance; }
+.hero p { max-width: 37rem; margin-top: 1.4rem; color: #edf2ff; font-size: clamp(1.05rem, 2vw, 1.25rem); }
