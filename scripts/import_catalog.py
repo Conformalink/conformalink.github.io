@@ -32,3 +32,4 @@ def json_file(name):
 
 def save(name, value):
     (dest / name).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
+
