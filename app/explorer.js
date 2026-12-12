@@ -123,3 +123,4 @@ async function start() {
   function renderResults() {
     const term = normalize(query.value);
     const matching = entries.filter((record) => {
+      const fields = [record.name, record.accession ?? "", ...(record.aliases ?? [])];
