@@ -59,3 +59,4 @@ function liverSection(entry) {
   score.className = "badge";
   const evidence = element("p", "Chapter updated " + entry.updated + " · ");
   evidence.className = "evidence";
+  evidence.append(link("Read the LiverTox chapter", entry.source));
