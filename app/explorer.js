@@ -145,3 +145,4 @@ async function start() {
   }
   const filters = document.querySelector("#filters");
   filters.addEventListener("submit", (event) => {
+    event.preventDefault();
