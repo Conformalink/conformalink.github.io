@@ -1,3 +1,4 @@
 [
   {"id":"dextromethorphan","name":"Dextromethorphan","aliases":["DXM","Delsym"],"description":"A cough suppressant. The liver converts part of it into dextrorphan and other metabolites.","source":"https://pubchem.ncbi.nlm.nih.gov/compound/5360696"},
   {"id":"acetaminophen","name":"Acetaminophen","aliases":["Paracetamol","Tylenol","APAP"],"description":"A medicine used for pain and fever. One of its liver metabolism routes produces a reactive byproduct.","source":"https://www.ncbi.nlm.nih.gov/books/NBK548162/"},
+  {"id":"caffeine","name":"Caffeine","aliases":["1,3,7-trimethylxanthine"],"description":"A stimulant that blocks signaling through adenosine receptors.","source":"https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=407"}
