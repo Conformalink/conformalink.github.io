@@ -16,3 +16,4 @@
   --cobalt: #1b387f;
   --amber: #efbd65;
 }
+* { box-sizing: border-box; }
