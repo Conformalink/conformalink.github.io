@@ -27,3 +27,4 @@ async function loadData(name) {
 }
 
 function section(title) {
+  const block = element("section");
