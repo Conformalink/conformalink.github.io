@@ -154,3 +154,4 @@ async function start() {
     renderResults();
   });
   kind.addEventListener("change", () => {
+    if (kind.value === "Protein") category.value = "";
