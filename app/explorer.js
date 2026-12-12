@@ -163,3 +163,4 @@ async function start() {
       document.querySelector("#record-title").focus();
     }
   });
+  filters.hidden = false;
