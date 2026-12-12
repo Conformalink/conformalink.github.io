@@ -77,3 +77,4 @@ for row in table("ligands.csv", skip=1):
     aliases = [plain(alias) for alias in row["Synonyms"].split("|") if plain(alias)]
     existing = curated_drugs.get(key, {})
     citation = "https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=" + ligand
+    drug = {"id": key, "name": plain(row["Name"]), "aliases": list(dict.fromkeys([*aliases, *existing.get("aliases", [])])), "description": clinical.get(ligand, ""), "source": citation}
