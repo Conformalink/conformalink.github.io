@@ -1,2 +1,3 @@
 {
   "P10635":{"image":"3tbg","pdb":"3TBG","caption":"Protein backbone from an experimental CYP2D6 structure with thioridazine."},
+  "P29274":{"image":"3rfm","pdb":"3RFM","caption":"Protein backbone from an experimental caffeine-bound adenosine A2A receptor structure.","simulation":"https://www.gpcrmd.org/view/773/"},
