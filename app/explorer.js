@@ -189,7 +189,7 @@ async function start() {
   query.addEventListener("input", resetResults);
   category.addEventListener("change", () => {
     if (category.value) kind.value = "Drug";
-    renderResults();
+    resetResults();
   });
   kind.addEventListener("change", () => {
     if (kind.value === "Protein") category.value = "";
