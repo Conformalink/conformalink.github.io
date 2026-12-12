@@ -8,3 +8,4 @@ from html import unescape
 from pathlib import Path
 
 source = Path(sys.argv[1])
+dest = Path(__file__).resolve().parents[1] / "app" / "data"
