@@ -89,3 +89,4 @@ function structureSection(record) {
     block.append(details);
   }
   return block;
+}
