@@ -58,3 +58,4 @@ function liverSection(entry) {
   const score = element("p", "LiverTox " + entry.category);
   score.className = "badge";
   const evidence = element("p", "Chapter updated " + entry.updated + " · ");
+  evidence.className = "evidence";
