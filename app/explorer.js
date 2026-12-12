@@ -175,7 +175,7 @@ async function start() {
   }
   function renderSelection(moveFocus = false) {
     renderResults();
-    showRecord(records.get(window.location.hash), interactions, records, liverTox, moveFocus);
+    showRecord(records.get(window.location.hash), interactions, records, liverTox, media, moveFocus);
   }
   const filters = document.querySelector("#filters");
   filters.addEventListener("submit", (event) => {
