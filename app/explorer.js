@@ -73,3 +73,4 @@ function structureSection(record) {
     list.append(item);
   }
   block.append(list);
+  if (record.motion) {
