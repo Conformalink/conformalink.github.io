@@ -43,3 +43,4 @@ for row in table("human.tsv", delimiter="\t"):
     existing = curated_proteins.get(accession, {})
     key = existing.get("id", accession.lower())
     if gene:
+        genes[gene.casefold()].add(key)
