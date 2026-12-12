@@ -103,3 +103,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   }
   const label = element("p", record.type === "Protein" ? "Human protein · " + record.accession : "Drug");
   label.className = "secondary";
+  const source = record.type === "Protein" ? "https://www.uniprot.org/uniprotkb/" + record.accession + "/entry" : record.source;
