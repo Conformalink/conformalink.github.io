@@ -154,7 +154,7 @@ async function start() {
     for (const [index, record] of entries.entries()) {
       if (kind.value && kind.value !== record.type) continue;
       if (category.value && (record.type !== "Drug" || liverTox[record.id]?.category !== category.value)) continue;
-        fields.some((field) => normalize(field).includes(term));
+      const fields = searchFields[index];
     });
     results.replaceChildren(...matching.map((record) => {
       const item = element("li");
