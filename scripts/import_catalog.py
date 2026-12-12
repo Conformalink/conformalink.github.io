@@ -36,3 +36,4 @@ def save(name, value):
 curated_proteins = {row["accession"]: row for row in json_file("proteins.json")}
 genes = defaultdict(set)
 proteins = []
+for row in table("human.tsv", delimiter="\t"):
