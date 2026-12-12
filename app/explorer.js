@@ -21,3 +21,4 @@ const recordHash = ({ type, id }) => "#" + type.toLowerCase() + "/" + id;
 const normalize = (text) => text.trim().toLowerCase().replace(/\s+/g, " ");
 
 async function loadData(name) {
+  const response = await fetch("./data/" + name + ".json");
