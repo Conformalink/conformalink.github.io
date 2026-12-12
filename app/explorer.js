@@ -34,3 +34,4 @@ function section(title) {
 
 function relationshipList(record, interactions, records) {
   const list = element("ul");
+  for (const edge of interactions.filter((edge) => edge[record.type.toLowerCase()] === record.id)) {
