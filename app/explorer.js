@@ -7,3 +7,4 @@ const panel = document.querySelector("#record");
 
 function element(tag, text = "") {
   const node = document.createElement(tag);
+  node.textContent = text;
