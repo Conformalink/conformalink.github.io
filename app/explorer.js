@@ -16,3 +16,4 @@ function link(text, href) {
   node.href = href;
   return node;
 }
+
