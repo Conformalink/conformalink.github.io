@@ -69,3 +69,4 @@ function structureSection(record) {
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
+    item.append(link(structure.label + " (" + structure.id + ")", "https://www.rcsb.org/3d-view/" + structure.id));
