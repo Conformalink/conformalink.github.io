@@ -112,3 +112,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   if (record.structures?.length) panel.append(structureSection(record));
   if (moveFocus) heading.focus();
 }
+
