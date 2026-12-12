@@ -95,3 +95,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   const heading = element("h2", record?.name ?? "Select a record");
   heading.id = "record-title";
   heading.tabIndex = -1;
+  panel.replaceChildren();
