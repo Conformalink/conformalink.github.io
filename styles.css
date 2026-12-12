@@ -44,3 +44,4 @@ a { color: inherit; text-decoration: none; }
 .features { padding-block: clamp(3rem, 8vw, 7rem); }
 .feature + .feature { margin-top: clamp(2.5rem, 7vw, 6rem); padding-top: clamp(2.5rem, 7vw, 6rem); border-top: 1px solid var(--line); }
 .feature img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .7rem; }
+.feature-copy { max-width: 34rem; padding-inline: clamp(0rem, 2vw, 1.75rem); }
