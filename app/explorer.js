@@ -116,3 +116,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
 async function start() {
   const [drugs, proteins, interactions, liverTox] = await Promise.all(["drugs", "proteins", "interactions", "liver-tox"].map(loadData));
   const entries = [...drugs.map((drug) => ({...drug, type:"Drug"})), ...proteins.map((protein) => ({...protein, type:"Protein"}))];
+  const records = new Map(entries.map((record) => [recordHash(record), record]));
