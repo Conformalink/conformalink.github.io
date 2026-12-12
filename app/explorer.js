@@ -25,3 +25,4 @@ async function loadData(name) {
   if (!response.ok) throw new Error("Unable to load " + name);
   return response.json();
 }
+
