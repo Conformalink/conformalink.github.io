@@ -161,6 +161,7 @@ async function start() {
     }
     const matching = ranked.flat();
     const visible = matching.slice(0, visibleCount);
+    results.replaceChildren(...visible.map((record) => {
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
       anchor.className = "result-link";
