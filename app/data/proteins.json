@@ -3,3 +3,4 @@
   {"id":"cyp3a4","name":"CYP3A4","accession":"P08684","description":"An enzyme that helps break down a wide range of drugs and other molecules.","structures":[{"id":"AF_AFP08684F1","label":"Protein alone · AlphaFold prediction"}]},
   {"id":"cyp2e1","name":"CYP2E1","accession":"P05181","description":"An enzyme that oxidizes small molecules. It contributes to one route of acetaminophen metabolism."},
   {"id":"adora2a","name":"ADORA2A","aliases":["A2A","adenosine A2A receptor"],"accession":"P29274","description":"A receptor that responds to the signaling molecule adenosine.","structures":[{"id":"3RFM","label":"Caffeine bound to a stabilized receptor · experimental"}]}
+]
