@@ -25,3 +25,4 @@ def summary(text):
     text = re.split(r";\s*FUNCTION:", text, maxsplit=1)[0].strip()
     if len(text) > 550:
         return text[:550].rsplit(" ", 1)[0] + "…"
+    return text
