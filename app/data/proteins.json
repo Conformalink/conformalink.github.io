@@ -1,2 +1,3 @@
 [
   {"id":"cyp2d6","name":"CYP2D6","accession":"P10635","description":"An enzyme that chemically modifies many compounds, including dextromethorphan.","structures":[{"id":"3TBG","label":"Thioridazine complex · experimental"},{"id":"4WNW","label":"Second thioridazine structure · experimental"},{"id":"AF_AFP10635F1","label":"Protein alone · AlphaFold prediction"}],"motion":true},
+  {"id":"cyp3a4","name":"CYP3A4","accession":"P08684","description":"An enzyme that helps break down a wide range of drugs and other molecules.","structures":[{"id":"AF_AFP08684F1","label":"Protein alone · AlphaFold prediction"}]},
