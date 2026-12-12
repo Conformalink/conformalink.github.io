@@ -23,3 +23,4 @@
 .record a { text-decoration: underline; text-underline-offset: .2em; }
 .record a:hover { text-decoration-thickness: 2px; }
 .record ul { list-style: none; padding: 0; display: grid; gap: .85rem; }
+.record .evidence { color: var(--muted); font-size: .88rem; }
