@@ -9,3 +9,4 @@
 .filters input::placeholder { color: var(--muted); opacity: 1; }
 .explorer-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: clamp(1.25rem, 4vw, 3rem); align-items: start; }
 .search-results h2 { font-size: 1.15rem; font-weight: 750; }
+#status, .record .secondary { color: var(--muted); }
