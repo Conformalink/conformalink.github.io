@@ -23,3 +23,4 @@ def summary(text):
     text = re.sub(r"\s*\{ECO:[^}]*\}", "", text)
     text = plain(re.sub(r"^FUNCTION:\s*", "", text))
     text = re.split(r";\s*FUNCTION:", text, maxsplit=1)[0].strip()
+    if len(text) > 550:
