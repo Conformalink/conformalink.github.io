@@ -49,3 +49,4 @@ a { color: inherit; text-decoration: none; }
 .feature p { margin-top: 1.15rem; color: var(--muted); font-size: 1.075rem; line-height: 1.72; }
 .next { background: var(--cobalt); color: #fff; }
 .site-footer { color: var(--muted); }
+@media (prefers-reduced-motion: reduce) { .action { transition: none; } }
