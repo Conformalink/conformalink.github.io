@@ -139,3 +139,4 @@ async function start() {
     }));
     status.textContent = matching.length ? matching.length + (matching.length === 1 ? " record" : " records") : "No matches. Try another name or clear the filters.";
   }
+  function renderSelection(moveFocus = false) {
