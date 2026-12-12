@@ -1,3 +1,4 @@
 {
   "acetaminophen":{"category":"A[HD]","description":"LiverTox identifies acetaminophen as an established cause of liver injury. Severe cases are associated with high doses.","updated":"January 28, 2016","source":"https://www.ncbi.nlm.nih.gov/books/NBK548162/"},
   "caffeine":{"category":"E","description":"LiverTox considers caffeine an unlikely cause of clinically apparent liver injury.","updated":"June 18, 2020","source":"https://www.ncbi.nlm.nih.gov/books/NBK559835/"}
+}
