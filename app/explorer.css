@@ -28,3 +28,4 @@
 .record .badge { display: inline-block; border: 1px solid var(--line); border-radius: .25rem; padding: .1rem .4rem; margin-bottom: .4rem; font-weight: 750; }
 .record summary { cursor: pointer; margin-top: .8rem; }
 .record details figure { margin-top: .75rem; }
+.record details img { width: min(100%, 30rem); height: auto; border-radius: .35rem; }
