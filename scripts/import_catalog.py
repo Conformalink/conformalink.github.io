@@ -28,3 +28,4 @@ def summary(text):
     return text
 
 def json_file(name):
+    return json.loads((dest / name).read_text())
