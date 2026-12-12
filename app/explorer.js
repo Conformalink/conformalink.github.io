@@ -78,3 +78,4 @@ function structureSection(record) {
     const figure = element("figure");
     const image = element("img");
     image.alt = "An elastic-network illustration of CYP2D6 flexing around a folded shape";
+    image.width = 480;
