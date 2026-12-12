@@ -168,3 +168,4 @@ async function start() {
   renderSelection();
 }
 
+start().catch(() => {
