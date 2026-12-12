@@ -9,3 +9,4 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --surface: #101927;
