@@ -158,3 +158,4 @@ async function start() {
     renderResults();
   });
   window.addEventListener("hashchange", () => renderSelection(true));
+  document.querySelector(".explorer-grid").addEventListener("click", (event) => {
