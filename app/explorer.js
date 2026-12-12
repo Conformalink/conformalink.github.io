@@ -10,3 +10,4 @@ function element(tag, text = "") {
   node.textContent = text;
   return node;
 }
+
