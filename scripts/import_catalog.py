@@ -54,3 +54,4 @@ for row in table("human.tsv", delimiter="\t"):
         record["structures"].append({"id": "AF_AF" + accession + "F1", "label": "AlphaFold prediction", "url": "https://alphafold.ebi.ac.uk/entry/" + accession})
     if pdb:
         record["structureDirectory"] = "https://www.rcsb.org/uniprot/" + accession
+    if existing:
