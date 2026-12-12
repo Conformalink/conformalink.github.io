@@ -26,3 +26,4 @@ async function loadData(name) {
   return response.json();
 }
 
+function section(title) {
