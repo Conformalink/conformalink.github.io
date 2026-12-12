@@ -160,6 +160,7 @@ async function start() {
       else if (fields.some((field) => field.includes(term))) ranked[2].push(record);
     }
     const matching = ranked.flat();
+    const visible = matching.slice(0, visibleCount);
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
       anchor.className = "result-link";
