@@ -7,3 +7,4 @@
     const theme = savedTheme ?? (preference.matches ? "dark" : "light");
     document.documentElement.dataset.theme = theme;
     document.querySelector("#theme-toggle")?.setAttribute("aria-pressed", String(theme === "dark"));
+  };
