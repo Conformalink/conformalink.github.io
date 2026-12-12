@@ -81,3 +81,4 @@ function structureSection(record) {
     image.width = 480;
     image.height = 440;
     figure.append(image, element("figcaption", "Simplified spring model of folded CYP2D6. The motion is exaggerated for visibility."));
+    details.addEventListener("toggle", () => {
