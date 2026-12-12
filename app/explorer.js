@@ -161,3 +161,4 @@ async function start() {
   document.querySelector(".explorer-grid").addEventListener("click", (event) => {
     if (event.target.closest('a[href^="#"]')?.hash === window.location.hash) {
       document.querySelector("#record-title").focus();
+    }
