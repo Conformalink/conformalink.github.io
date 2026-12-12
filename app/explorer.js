@@ -124,7 +124,7 @@ function showRecord(record, interactions, records, liverTox, media, moveFocus) {
   const label = element("p", record.type === "Protein" ? "Human protein · " + record.accession : "Drug");
   label.className = "secondary";
   const source = record.type === "Protein" ? "https://www.uniprot.org/uniprotkb/" + record.accession + "/entry" : record.source;
-  panel.append(label, heading, element("p", record.description), link("Reference record", source));
+  panel.append(label, heading);
   const relationships = section("Documented interactions");
   relationships.append(relationshipList(record, interactions, records));
   panel.append(relationships);
