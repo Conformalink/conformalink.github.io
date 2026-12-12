@@ -151,3 +151,4 @@ async function start() {
   query.addEventListener("input", renderResults);
   category.addEventListener("change", () => {
     if (category.value) kind.value = "Drug";
+    renderResults();
