@@ -72,3 +72,4 @@ function structureSection(record) {
     item.append(link(structure.label + " (" + structure.id + ")", "https://www.rcsb.org/3d-view/" + structure.id));
     list.append(item);
   }
+  block.append(list);
