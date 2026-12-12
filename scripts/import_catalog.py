@@ -90,3 +90,4 @@ for row in details:
     if row["Target Species"] != "Human" or len(matches) != 1 or ligand not in drugs or not target or target == "0":
         continue
     drug = drugs[ligand]["id"]
+    protein = next(iter(matches))
