@@ -88,3 +88,4 @@ function structureSection(record) {
     details.append(element("summary", "Play flex animation"), figure);
     block.append(details);
   }
+  return block;
