@@ -21,3 +21,4 @@
 .record h3 { margin-bottom: .65rem; font-size: 1.13rem; font-weight: 750; }
 .record section { margin-top: 1.3rem; padding-top: 1.15rem; border-top: 1px solid var(--line); }
 .record a { text-decoration: underline; text-underline-offset: .2em; }
+.record a:hover { text-decoration-thickness: 2px; }
