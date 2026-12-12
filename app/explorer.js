@@ -6,3 +6,4 @@ const status = document.querySelector("#status");
 const panel = document.querySelector("#record");
 
 function element(tag, text = "") {
+  const node = document.createElement(tag);
