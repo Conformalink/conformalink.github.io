@@ -5,3 +5,4 @@
 - **Liver injury:** [NIH LiverTox](https://www.ncbi.nlm.nih.gov/books/NBK547852/). The site retains its previously curated records for caffeine and acetaminophen.
 - **Structure previews:** Backbone projections generated from Protein Data Bank entries [3TBG](https://www.rcsb.org/structure/3TBG), [3RFM](https://www.rcsb.org/structure/3RFM), [4HHB](https://www.rcsb.org/structure/4HHB), and [1TUP](https://www.rcsb.org/structure/1TUP). Color identifies protein chains. The projected traces omit ligands and DNA.
 - **Motion:** The ADORA2A record links to [GPCRmd simulation 773](https://www.gpcrmd.org/view/773/). The CYP2D6 animation illustrates a mode calculated from a simplified elastic-network model.
+
