@@ -43,3 +43,4 @@ function relationshipList(record, interactions, records) {
     const evidence = element("p", edge.detail + " ");
     evidence.className = "evidence";
     evidence.append(link(edge.sourceLabel, edge.source));
+    item.append(title, evidence);
