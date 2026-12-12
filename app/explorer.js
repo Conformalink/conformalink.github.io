@@ -62,3 +62,4 @@ function liverSection(entry) {
   evidence.append(link("Read the LiverTox chapter", entry.source));
   block.append(score, element("p", entry.description), evidence);
   return block;
+}
