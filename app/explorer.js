@@ -1,3 +1,4 @@
 const query = document.querySelector("#query");
 const kind = document.querySelector("#kind");
 const category = document.querySelector("#category");
+const results = document.querySelector("#results");
