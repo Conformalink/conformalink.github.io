@@ -129,3 +129,4 @@ async function start() {
         fields.some((field) => normalize(field).includes(term));
     });
     results.replaceChildren(...matching.map((record) => {
+      const item = element("li");
