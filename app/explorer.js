@@ -37,3 +37,4 @@ function relationshipList(record, interactions, records) {
   for (const edge of interactions.filter((edge) => edge[record.type.toLowerCase()] === record.id)) {
     const drug = records.get("#drug/" + edge.drug);
     const protein = records.get("#protein/" + edge.protein);
+    const item = element("li");
