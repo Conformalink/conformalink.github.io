@@ -113,3 +113,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   if (moveFocus) heading.focus();
 }
 
+async function start() {
