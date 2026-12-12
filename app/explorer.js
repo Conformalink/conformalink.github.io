@@ -107,3 +107,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   panel.append(label, heading, element("p", record.description), link("Reference record", source));
   const relationships = section("Documented interactions");
   relationships.append(relationshipList(record, interactions, records));
+  panel.append(relationships);
