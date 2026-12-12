@@ -40,3 +40,4 @@ for row in table("human.tsv", delimiter="\t"):
     accession = row["Entry"]
     gene = row["Gene Names (primary)"]
     full_name = row["Protein names"].split(" (", 1)[0]
+    existing = curated_proteins.get(accession, {})
