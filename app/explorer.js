@@ -40,3 +40,4 @@ function relationshipList(record, interactions, records) {
     const item = element("li");
     const title = element("p");
     title.append(link(drug.name, recordHash(drug)), " · " + edge.relationship.toLowerCase() + " · ", link(protein.name, recordHash(protein)));
+    const evidence = element("p", edge.detail + " ");
