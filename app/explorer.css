@@ -30,3 +30,4 @@
 .record details figure { margin-top: .75rem; }
 .record details img { width: min(100%, 30rem); height: auto; border-radius: .35rem; }
 @media (max-width: 46rem) {
+  .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
