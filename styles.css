@@ -29,7 +29,7 @@ a { color: inherit; text-decoration: none; }
 .brand img { border-radius: .45rem; }
 .nav-links > a, .theme-toggle { display: inline-flex; min-height: 44px; align-items: center; font-size: .9rem; font-weight: 650; }
 .nav-links > a:hover { text-decoration: underline; text-underline-offset: .3em; }
-.theme-toggle { background: transparent; color: var(--ink); border: 1px solid var(--line); border-radius: .4rem; padding-inline: .7rem; cursor: pointer; }
+.theme-toggle { gap: .55rem; background: transparent; color: var(--ink); border: 0; padding-inline: .2rem; cursor: pointer; }
 .theme-toggle[hidden] { display: none; }
 .theme-toggle[aria-pressed="true"] { border-color: var(--amber); }
 .hero { min-height: clamp(29rem, 67vh, 43rem); color: #fff; background: linear-gradient(90deg, #0b1429f5 0%, #0b1429c9 46%, #0b142977 100%), url("assets/lab.webp") center 52% / cover; }
