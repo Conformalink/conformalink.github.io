@@ -41,3 +41,4 @@ a { color: inherit; text-decoration: none; }
 .action:hover { background: #e0e9fb; }
 .action span { color: #80550f; }
 .hero .action { margin-top: 1.75rem; }
+.features { padding-block: clamp(3rem, 8vw, 7rem); }
