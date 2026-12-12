@@ -33,3 +33,4 @@ function section(title) {
 }
 
 function relationshipList(record, interactions, records) {
+  const list = element("ul");
