@@ -122,3 +122,4 @@ async function start() {
   }
   function renderResults() {
     const term = normalize(query.value);
+    const matching = entries.filter((record) => {
