@@ -68,3 +68,4 @@ function structureSection(record) {
   const block = section("Structure & motion");
   const list = element("ul");
   for (const structure of record.structures) {
+    const item = element("li");
