@@ -91,6 +91,7 @@ function structureSection(record, media) {
   if (media?.simulation) {
     const motionLink = element("p");
     motionLink.append(link("View a published molecular dynamics simulation on GPCRmd", media.simulation));
+    block.append(motionLink);
   if (record.motion) {
     const details = element("details");
     const figure = element("figure");
