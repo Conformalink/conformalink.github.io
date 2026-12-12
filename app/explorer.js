@@ -134,3 +134,4 @@ async function start() {
       anchor.className = "result-link";
       anchor.append(element("span", record.type));
       if (window.location.hash === recordHash(record)) anchor.setAttribute("aria-current", "true");
+      item.append(anchor);
