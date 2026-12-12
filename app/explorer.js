@@ -155,7 +155,7 @@ async function start() {
       if (kind.value && kind.value !== record.type) continue;
       if (category.value && (record.type !== "Drug" || liverTox[record.id]?.category !== category.value)) continue;
       const fields = searchFields[index];
-    });
+      if (!term || fields.includes(term)) ranked[0].push(record);
     results.replaceChildren(...matching.map((record) => {
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
