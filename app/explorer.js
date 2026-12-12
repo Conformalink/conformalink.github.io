@@ -55,3 +55,4 @@ function liverSection(entry) {
     block.append(element("p", "No LiverTox entry matched in this catalog."));
     return block;
   }
+  const score = element("p", "LiverTox " + entry.category);
