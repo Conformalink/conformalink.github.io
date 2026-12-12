@@ -16,3 +16,4 @@ def table(name, *, delimiter=",", skip=0):
             next(stream)
         return list(csv.DictReader(stream, delimiter=delimiter))
 
+def plain(text):
