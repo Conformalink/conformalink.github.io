@@ -31,3 +31,4 @@ def json_file(name):
     return json.loads((dest / name).read_text())
 
 def save(name, value):
+    (dest / name).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
