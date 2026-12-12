@@ -31,3 +31,4 @@ function section(title) {
   block.append(element("h3", title));
   return block;
 }
+
