@@ -12,3 +12,4 @@
   preference.addEventListener("change", apply);
   document.addEventListener("DOMContentLoaded", () => {
     const toggle = document.querySelector("#theme-toggle");
+    apply();
