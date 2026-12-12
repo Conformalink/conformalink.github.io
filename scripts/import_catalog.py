@@ -85,3 +85,4 @@ for row in table("ligands.csv", skip=1):
 
 edges = {(edge["drug"], edge["protein"]): edge for edge in json_file("interactions.json")}
 for row in details:
+    ligand, target = row["Ligand ID"], row["Target ID"]
