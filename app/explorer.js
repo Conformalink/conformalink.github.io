@@ -90,6 +90,7 @@ function structureSection(record, media) {
   if (record.structureDirectory) block.append(link("Browse all structures mapped by RCSB", record.structureDirectory));
   if (media?.simulation) {
     const motionLink = element("p");
+    motionLink.append(link("View a published molecular dynamics simulation on GPCRmd", media.simulation));
   if (record.motion) {
     const details = element("details");
     const figure = element("figure");
