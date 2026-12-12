@@ -15,3 +15,4 @@ def table(name, *, delimiter=",", skip=0):
         for _ in range(skip):
             next(stream)
         return list(csv.DictReader(stream, delimiter=delimiter))
+
