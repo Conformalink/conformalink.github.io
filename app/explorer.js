@@ -11,3 +11,4 @@ function element(tag, text = "") {
   return node;
 }
 
+function link(text, href) {
