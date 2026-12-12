@@ -8,3 +8,4 @@
     document.documentElement.dataset.theme = theme;
     document.querySelector("#theme-toggle")?.setAttribute("aria-pressed", String(theme === "dark"));
   };
+  apply();
