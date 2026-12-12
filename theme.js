@@ -9,3 +9,4 @@
     document.querySelector("#theme-toggle")?.setAttribute("aria-pressed", String(theme === "dark"));
   };
   apply();
+  preference.addEventListener("change", apply);
