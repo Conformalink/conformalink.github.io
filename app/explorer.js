@@ -132,3 +132,4 @@ async function start() {
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
       anchor.className = "result-link";
+      anchor.append(element("span", record.type));
