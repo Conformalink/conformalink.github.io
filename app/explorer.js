@@ -74,3 +74,4 @@ function structureSection(record) {
   }
   block.append(list);
   if (record.motion) {
+    const details = element("details");
