@@ -144,3 +144,4 @@ async function start() {
     showRecord(records.get(window.location.hash), interactions, records, liverTox, moveFocus);
   }
   const filters = document.querySelector("#filters");
+  filters.addEventListener("submit", (event) => {
