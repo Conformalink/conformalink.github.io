@@ -51,3 +51,4 @@ function relationshipList(record, interactions, records) {
 
 function liverSection(entry) {
   const block = section("Liver injury evidence");
+  if (!entry) {
