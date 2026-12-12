@@ -170,3 +170,4 @@ async function start() {
 
 start().catch(() => {
   status.textContent = "The catalog could not be loaded. Reload the page to try again.";
+});
