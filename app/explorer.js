@@ -193,6 +193,7 @@ async function start() {
   });
   kind.addEventListener("change", () => {
     if (kind.value === "Protein") category.value = "";
+    resetResults();
     renderResults();
   });
   window.addEventListener("hashchange", () => renderSelection(true));
