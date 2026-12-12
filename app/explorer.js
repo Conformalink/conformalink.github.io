@@ -127,3 +127,4 @@ async function start() {
       return (!kind.value || kind.value === record.type) &&
         (!category.value || (record.type === "Drug" && liverTox[record.id]?.category === category.value)) &&
         fields.some((field) => normalize(field).includes(term));
+    });
