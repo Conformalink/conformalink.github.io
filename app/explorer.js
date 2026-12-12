@@ -45,3 +45,4 @@ function relationshipList(record, interactions, records) {
     evidence.append(link(edge.sourceLabel, edge.source));
     item.append(title, evidence);
     list.append(item);
+  }
