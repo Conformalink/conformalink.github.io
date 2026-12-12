@@ -24,3 +24,4 @@ a { color: inherit; text-decoration: none; }
 .skip { position: absolute; z-index: 5; top: .75rem; left: .75rem; padding: .6rem 1rem; background: var(--surface); transform: translateY(-200%); }
 .skip:focus { transform: none; }
 .shell { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); }
