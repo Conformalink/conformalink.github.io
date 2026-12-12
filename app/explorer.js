@@ -80,3 +80,4 @@ function structureSection(record) {
     image.alt = "An elastic-network illustration of CYP2D6 flexing around a folded shape";
     image.width = 480;
     image.height = 440;
+    figure.append(image, element("figcaption", "Simplified spring model of folded CYP2D6. The motion is exaggerated for visibility."));
