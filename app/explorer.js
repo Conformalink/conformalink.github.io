@@ -129,7 +129,7 @@ function showRecord(record, interactions, records, liverTox, media, moveFocus) {
   const description = record.description || (record.type === "Protein" ? "No function summary in this UniProt release." : "No clinical-use summary in this Guide to Pharmacology record.");
   panel.append(element("p", description), link("Reference record", source));
   const relationships = section("Documented interactions");
-  relationships.append(relationshipList(record, interactions, records));
+  const documented = relationshipList(record, interactions, records);
   panel.append(relationships);
   if (record.type === "Drug") panel.append(liverSection(liverTox[record.id]));
   if (record.structures?.length) panel.append(structureSection(record));
