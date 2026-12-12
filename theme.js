@@ -16,3 +16,4 @@
     toggle.hidden = false;
     toggle.addEventListener("click", () => {
       savedTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+      try { localStorage.setItem("conformalink-theme", savedTheme); } catch {}
