@@ -64,3 +64,4 @@ for row in table("human.tsv", delimiter="\t"):
     proteins.append(record)
 
 primary = {(row["Ligand ID"], row["Target ID"]) for row in table("primary.csv", skip=1) if row["Target Species"] == "Human"}
+details = table("approved_drug_detailed_interactions.csv", skip=1)
