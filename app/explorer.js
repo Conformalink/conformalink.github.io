@@ -101,3 +101,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
     panel.append(heading, element("p", "Choose a drug or protein from the results to see its evidence."));
     return;
   }
+  const label = element("p", record.type === "Protein" ? "Human protein · " + record.accession : "Drug");
