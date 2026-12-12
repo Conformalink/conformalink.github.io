@@ -121,3 +121,4 @@ async function start() {
     category.add(new Option(score, score));
   }
   function renderResults() {
+    const term = normalize(query.value);
