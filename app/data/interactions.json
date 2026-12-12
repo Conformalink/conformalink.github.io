@@ -1,1 +1,2 @@
 [
+  {"drug":"dextromethorphan","protein":"cyp2d6","relationship":"Metabolized by","detail":"CYP2D6 converts dextromethorphan to dextrorphan by removing a methyl group from oxygen.","source":"https://pubmed.ncbi.nlm.nih.gov/7826826/","sourceLabel":"Human liver study"},
