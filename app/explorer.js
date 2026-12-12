@@ -32,3 +32,4 @@ function section(title) {
   return block;
 }
 
+function relationshipList(record, interactions, records) {
