@@ -54,3 +54,4 @@ function liverSection(entry) {
   if (!entry) {
     block.append(element("p", "No LiverTox entry matched in this catalog."));
     return block;
+  }
