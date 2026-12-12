@@ -71,3 +71,4 @@ curated_ligands = {"6953":"dextromethorphan", "5239":"acetaminophen", "407":"caf
 drugs = {}
 for row in table("ligands.csv", skip=1):
     if row["Approved"].casefold() != "yes":
+        continue
