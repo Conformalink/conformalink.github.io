@@ -76,3 +76,4 @@ for row in table("ligands.csv", skip=1):
     key = curated_ligands.get(ligand, "gtop-" + ligand)
     aliases = [plain(alias) for alias in row["Synonyms"].split("|") if plain(alias)]
     existing = curated_drugs.get(key, {})
+    citation = "https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=" + ligand
