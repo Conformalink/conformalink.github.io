@@ -199,6 +199,7 @@ async function start() {
     const firstNew = results.childElementCount;
     visibleCount += pageSize;
     renderResults();
+    results.children[firstNew]?.querySelector("a")?.focus();
   });
   window.addEventListener("hashchange", () => renderSelection(true));
   document.querySelector(".explorer-grid").addEventListener("click", (event) => {
