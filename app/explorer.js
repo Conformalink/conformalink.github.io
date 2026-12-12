@@ -4,6 +4,7 @@ const category = document.querySelector("#category");
 const results = document.querySelector("#results");
 const status = document.querySelector("#status");
 const more = document.querySelector("#show-more");
+const pageSize = 25;
 const panel = document.querySelector("#record");
 
 function element(tag, text = "") {
