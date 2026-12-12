@@ -162,3 +162,4 @@ async function start() {
     if (event.target.closest('a[href^="#"]')?.hash === window.location.hash) {
       document.querySelector("#record-title").focus();
     }
+  });
