@@ -27,3 +27,4 @@ def summary(text):
         return text[:550].rsplit(" ", 1)[0] + "…"
     return text
 
+def json_file(name):
