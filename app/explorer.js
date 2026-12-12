@@ -63,3 +63,4 @@ function liverSection(entry) {
   block.append(score, element("p", entry.description), evidence);
   return block;
 }
+
