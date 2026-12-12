@@ -3,3 +3,4 @@
 .explorer-intro h1 { font-size: clamp(2.65rem, 7vw, 5rem); }
 .explorer-intro p { margin-top: .8rem; color: var(--muted); font-size: 1.08rem; }
 .filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 1rem; margin-block: 2rem; }
+.filters[hidden], .record[hidden] { display: none; }
