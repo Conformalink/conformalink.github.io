@@ -62,3 +62,4 @@ for row in table("human.tsv", delimiter="\t"):
         record["structures"] = list(structures.values())
         record.update({field: value for field, value in existing.items() if field not in {"aliases", "structures"}})
     proteins.append(record)
+
