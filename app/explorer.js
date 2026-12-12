@@ -133,7 +133,7 @@ function showRecord(record, interactions, records, liverTox, media, moveFocus) {
   relationships.append(documented.childElementCount ? documented : element("p", "No human drug–protein relationships are mapped to this record in the local catalog."));
   panel.append(relationships);
   if (record.type === "Drug") panel.append(liverSection(liverTox[record.id]));
-  if (record.structures?.length) panel.append(structureSection(record));
+  if (record.structures?.length || media[record.accession]) panel.append(structureSection(record, media[record.accession]));
   if (moveFocus) heading.focus();
 }
 
