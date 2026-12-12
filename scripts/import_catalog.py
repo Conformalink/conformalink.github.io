@@ -38,3 +38,4 @@ genes = defaultdict(set)
 proteins = []
 for row in table("human.tsv", delimiter="\t"):
     accession = row["Entry"]
+    gene = row["Gene Names (primary)"]
