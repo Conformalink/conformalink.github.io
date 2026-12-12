@@ -49,3 +49,4 @@ function relationshipList(record, interactions, records) {
   return list;
 }
 
+function liverSection(entry) {
