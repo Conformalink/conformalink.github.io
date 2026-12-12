@@ -13,3 +13,4 @@ dest = Path(__file__).resolve().parents[1] / "app" / "data"
 def table(name, *, delimiter=",", skip=0):
     with (source / name).open(encoding="utf-8-sig", newline="") as stream:
         for _ in range(skip):
+            next(stream)
