@@ -56,3 +56,4 @@ for row in table("human.tsv", delimiter="\t"):
         record["structureDirectory"] = "https://www.rcsb.org/uniprot/" + accession
     if existing:
         record["aliases"] = list(dict.fromkeys([*record["aliases"], *existing.get("aliases", [])]))
+        structures = {item["id"]: item for item in existing.get("structures", [])}
