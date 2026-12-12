@@ -64,3 +64,4 @@ function liverSection(entry) {
   return block;
 }
 
+function structureSection(record) {
