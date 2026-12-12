@@ -52,3 +52,4 @@ function relationshipList(record, interactions, records) {
 function liverSection(entry) {
   const block = section("Liver injury evidence");
   if (!entry) {
+    block.append(element("p", "No LiverTox entry matched in this catalog."));
