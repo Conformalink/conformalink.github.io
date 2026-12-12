@@ -136,3 +136,4 @@ async function start() {
       if (window.location.hash === recordHash(record)) anchor.setAttribute("aria-current", "true");
       item.append(anchor);
       return item;
+    }));
