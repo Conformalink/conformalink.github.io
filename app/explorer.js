@@ -124,3 +124,4 @@ async function start() {
     const term = normalize(query.value);
     const matching = entries.filter((record) => {
       const fields = [record.name, record.accession ?? "", ...(record.aliases ?? [])];
+      return (!kind.value || kind.value === record.type) &&
