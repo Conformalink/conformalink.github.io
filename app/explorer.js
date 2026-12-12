@@ -182,7 +182,7 @@ async function start() {
     event.preventDefault();
     results.querySelector("a")?.click();
   });
-  query.addEventListener("input", renderResults);
+  function resetResults() {
   category.addEventListener("change", () => {
     if (category.value) kind.value = "Drug";
     renderResults();
