@@ -51,3 +51,4 @@ for row in table("human.tsv", delimiter="\t"):
     pdb = [item for item in row["PDB"].split(";") if re.fullmatch(r"[0-9][A-Za-z0-9]{3}", item)]
     record["structures"] = [{"id": item, "label": "PDB structure"} for item in pdb[:4]]
     if row["AlphaFoldDB"].split(";")[0] == accession:
+        record["structures"].append({"id": "AF_AF" + accession + "F1", "label": "AlphaFold prediction", "url": "https://alphafold.ebi.ac.uk/entry/" + accession})
