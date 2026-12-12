@@ -89,3 +89,4 @@ for row in details:
     matches = genes[row["Target Gene Name"].strip().casefold()]
     if row["Target Species"] != "Human" or len(matches) != 1 or ligand not in drugs or not target or target == "0":
         continue
+    drug = drugs[ligand]["id"]
