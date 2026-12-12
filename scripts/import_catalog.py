@@ -26,3 +26,4 @@ def summary(text):
     if len(text) > 550:
         return text[:550].rsplit(" ", 1)[0] + "…"
     return text
+
