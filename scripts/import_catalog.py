@@ -4,3 +4,4 @@ import json
 import re
 import sys
 from collections import defaultdict
+from html import unescape
