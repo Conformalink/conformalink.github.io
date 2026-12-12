@@ -4,3 +4,4 @@
   try { savedTheme = localStorage.getItem("conformalink-theme"); } catch {}
   if (savedTheme !== "dark" && savedTheme !== "light") savedTheme = undefined;
   const apply = () => {
+    const theme = savedTheme ?? (preference.matches ? "dark" : "light");
