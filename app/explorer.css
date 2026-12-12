@@ -18,3 +18,4 @@
 .result-link span { font-size: .75rem; color: var(--muted); }
 .record { min-width: 0; border: 1px solid var(--line); border-radius: .75rem; padding: clamp(1.15rem, 4vw, 2.5rem); }
 .record h2 { font-size: clamp(1.9rem, 5vw, 3.25rem); margin-block: .2rem .65rem; }
+.record h3 { margin-bottom: .65rem; font-size: 1.13rem; font-weight: 750; }
