@@ -48,3 +48,4 @@ for row in table("human.tsv", delimiter="\t"):
     function = summary(row["Function [CC]"])
     if function:
         record["description"] = function
+    pdb = [item for item in row["PDB"].split(";") if re.fullmatch(r"[0-9][A-Za-z0-9]{3}", item)]
