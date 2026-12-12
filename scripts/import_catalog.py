@@ -65,3 +65,4 @@ for row in table("human.tsv", delimiter="\t"):
 
 primary = {(row["Ligand ID"], row["Target ID"]) for row in table("primary.csv", skip=1) if row["Target Species"] == "Human"}
 details = table("approved_drug_detailed_interactions.csv", skip=1)
+clinical = {row["Ligand ID"]: plain(row["Clinical Use Comment"]) for row in details if row["Clinical Use Comment"]}
