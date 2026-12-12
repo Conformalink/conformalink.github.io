@@ -34,3 +34,4 @@ def save(name, value):
     (dest / name).write_text(json.dumps(value, ensure_ascii=False, separators=(",", ":")) + "\n")
 
 curated_proteins = {row["accession"]: row for row in json_file("proteins.json")}
+genes = defaultdict(set)
