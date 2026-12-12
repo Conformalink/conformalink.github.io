@@ -118,3 +118,4 @@ async function start() {
   const entries = [...drugs.map((drug) => ({...drug, type:"Drug"})), ...proteins.map((protein) => ({...protein, type:"Protein"}))];
   const records = new Map(entries.map((record) => [recordHash(record), record]));
   for (const score of [...new Set(Object.values(liverTox).map((entry) => entry.category))].sort()) {
+    category.add(new Option(score, score));
