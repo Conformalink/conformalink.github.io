@@ -79,3 +79,4 @@ for row in table("ligands.csv", skip=1):
     citation = "https://www.guidetopharmacology.org/GRAC/LigandDisplayForward?ligandId=" + ligand
     drug = {"id": key, "name": plain(row["Name"]), "aliases": list(dict.fromkeys([*aliases, *existing.get("aliases", [])])), "description": clinical.get(ligand, ""), "source": citation}
     drug.update({field: value for field, value in existing.items() if field != "aliases"})
+    if row["Withdrawn"].casefold() == "yes":
