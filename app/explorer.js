@@ -125,3 +125,4 @@ async function start() {
     const matching = entries.filter((record) => {
       const fields = [record.name, record.accession ?? "", ...(record.aliases ?? [])];
       return (!kind.value || kind.value === record.type) &&
+        (!category.value || (record.type === "Drug" && liverTox[record.id]?.category === category.value)) &&
