@@ -86,3 +86,4 @@ function structureSection(record) {
       else image.removeAttribute("src");
     });
     details.append(element("summary", "Play flex animation"), figure);
+    block.append(details);
