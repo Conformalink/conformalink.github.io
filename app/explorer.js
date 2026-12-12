@@ -171,6 +171,7 @@ async function start() {
       return item;
     }));
     more.hidden = visible.length >= matching.length;
+    status.textContent = matching.length ? "Showing " + counts.format(visible.length) + " of " + counts.format(matching.length) : "No matches. Try another name or clear the filters.";
   }
   function renderSelection(moveFocus = false) {
     renderResults();
