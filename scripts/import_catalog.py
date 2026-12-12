@@ -10,3 +10,4 @@ from pathlib import Path
 source = Path(sys.argv[1])
 dest = Path(__file__).resolve().parents[1] / "app" / "data"
 
+def table(name, *, delimiter=",", skip=0):
