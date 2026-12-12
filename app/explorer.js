@@ -151,7 +151,7 @@ async function start() {
   function renderResults() {
     const term = normalize(query.value);
     const ranked = [[], [], []];
-      const fields = [record.name, record.accession ?? "", ...(record.aliases ?? [])];
+    for (const [index, record] of entries.entries()) {
       return (!kind.value || kind.value === record.type) &&
         (!category.value || (record.type === "Drug" && liverTox[record.id]?.category === category.value)) &&
         fields.some((field) => normalize(field).includes(term));
