@@ -133,3 +133,4 @@ async function start() {
       const anchor = link(record.name, recordHash(record));
       anchor.className = "result-link";
       anchor.append(element("span", record.type));
+      if (window.location.hash === recordHash(record)) anchor.setAttribute("aria-current", "true");
