@@ -56,3 +56,4 @@ function liverSection(entry) {
     return block;
   }
   const score = element("p", "LiverTox " + entry.category);
+  score.className = "badge";
