@@ -11,3 +11,4 @@
 .search-results h2 { font-size: 1.15rem; font-weight: 750; }
 #status, .record .secondary { color: var(--muted); }
 .result-list { list-style: none; padding: 0; margin-top: .65rem; }
+.result-list li { border-top: 1px solid var(--line); }
