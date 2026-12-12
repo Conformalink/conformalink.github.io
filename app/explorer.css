@@ -16,3 +16,4 @@
 .result-link:hover, .result-link[aria-current="true"] { background: color-mix(in srgb, var(--ink) 8%, var(--surface)); }
 .result-link[aria-current="true"] { box-shadow: inset 3px 0 var(--amber); }
 .result-link span { font-size: .75rem; color: var(--muted); }
+.record { min-width: 0; border: 1px solid var(--line); border-radius: .75rem; padding: clamp(1.15rem, 4vw, 2.5rem); }
