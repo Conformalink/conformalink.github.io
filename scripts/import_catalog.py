@@ -59,3 +59,4 @@ for row in table("human.tsv", delimiter="\t"):
         structures = {item["id"]: item for item in existing.get("structures", [])}
         for item in record["structures"]:
             structures.setdefault(item["id"], item)
+        record["structures"] = list(structures.values())
