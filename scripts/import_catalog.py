@@ -81,3 +81,4 @@ for row in table("ligands.csv", skip=1):
     drug.update({field: value for field, value in existing.items() if field != "aliases"})
     if row["Withdrawn"].casefold() == "yes":
         drug["withdrawn"] = True
+    drugs[ligand] = drug
