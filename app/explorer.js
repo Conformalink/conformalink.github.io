@@ -197,6 +197,7 @@ async function start() {
   });
   more.addEventListener("click", () => {
     const firstNew = results.childElementCount;
+    visibleCount += pageSize;
     renderResults();
   });
   window.addEventListener("hashchange", () => renderSelection(true));
