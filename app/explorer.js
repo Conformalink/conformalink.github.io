@@ -120,3 +120,4 @@ async function start() {
   for (const score of [...new Set(Object.values(liverTox).map((entry) => entry.category))].sort()) {
     category.add(new Option(score, score));
   }
+  function renderResults() {
