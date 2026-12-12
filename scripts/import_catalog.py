@@ -17,3 +17,4 @@ def table(name, *, delimiter=",", skip=0):
         return list(csv.DictReader(stream, delimiter=delimiter))
 
 def plain(text):
+    return " ".join(unescape(re.sub(r"<[^>]*>", "", text or "")).split())
