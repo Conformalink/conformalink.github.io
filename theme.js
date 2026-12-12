@@ -5,3 +5,4 @@
   if (savedTheme !== "dark" && savedTheme !== "light") savedTheme = undefined;
   const apply = () => {
     const theme = savedTheme ?? (preference.matches ? "dark" : "light");
+    document.documentElement.dataset.theme = theme;
