@@ -84,3 +84,4 @@ function structureSection(record) {
     details.addEventListener("toggle", () => {
       if (details.open) image.src = "../assets/cyp2d6-flex.gif";
       else image.removeAttribute("src");
+    });
