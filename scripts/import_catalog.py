@@ -87,3 +87,4 @@ edges = {(edge["drug"], edge["protein"]): edge for edge in json_file("interactio
 for row in details:
     ligand, target = row["Ligand ID"], row["Target ID"]
     matches = genes[row["Target Gene Name"].strip().casefold()]
+    if row["Target Species"] != "Human" or len(matches) != 1 or ligand not in drugs or not target or target == "0":
