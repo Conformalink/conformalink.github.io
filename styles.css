@@ -8,3 +8,4 @@
   --amber: #a97016;
 }
 :root[data-theme="dark"] {
+  color-scheme: dark;
