@@ -60,3 +60,4 @@ function liverSection(entry) {
   const evidence = element("p", "Chapter updated " + entry.updated + " · ");
   evidence.className = "evidence";
   evidence.append(link("Read the LiverTox chapter", entry.source));
+  block.append(score, element("p", entry.description), evidence);
