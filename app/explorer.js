@@ -159,3 +159,4 @@ async function start() {
   });
   window.addEventListener("hashchange", () => renderSelection(true));
   document.querySelector(".explorer-grid").addEventListener("click", (event) => {
+    if (event.target.closest('a[href^="#"]')?.hash === window.location.hash) {
