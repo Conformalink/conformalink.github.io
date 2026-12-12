@@ -140,6 +140,7 @@ function showRecord(record, interactions, records, liverTox, media, moveFocus) {
 async function start() {
   const [drugs, proteins, interactions, liverTox, media] = await Promise.all(["approved-drugs", "human-proteins", "approved-interactions", "liver-tox", "protein-media"].map(loadData));
   const entries = [...drugs.map((drug) => ({...drug, type:"Drug"})), ...proteins.map((protein) => ({...protein, type:"Protein"}))];
+  const searchFields = entries.map((record) => [record.name, record.accession ?? "", ...(record.aliases ?? [])].map(normalize));
   const records = new Map(entries.map((record) => [recordHash(record), record]));
   for (const score of [...new Set(Object.values(liverTox).map((entry) => entry.category))].sort()) {
     category.add(new Option(score, score));
