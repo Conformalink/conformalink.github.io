@@ -195,6 +195,7 @@ async function start() {
     if (kind.value === "Protein") category.value = "";
     resetResults();
   });
+  more.addEventListener("click", () => {
     renderResults();
   });
   window.addEventListener("hashchange", () => renderSelection(true));
