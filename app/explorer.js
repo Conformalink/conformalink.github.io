@@ -142,6 +142,7 @@ async function start() {
   const entries = [...drugs.map((drug) => ({...drug, type:"Drug"})), ...proteins.map((protein) => ({...protein, type:"Protein"}))];
   const searchFields = entries.map((record) => [record.name, record.accession ?? "", ...(record.aliases ?? [])].map(normalize));
   const counts = new Intl.NumberFormat("en");
+  document.querySelector("#catalog-scope").textContent = counts.format(proteins.length) + " proteins · " + counts.format(drugs.length) + " drug records";
   const records = new Map(entries.map((record) => [recordHash(record), record]));
   for (const score of [...new Set(Object.values(liverTox).map((entry) => entry.category))].sort()) {
     category.add(new Option(score, score));
