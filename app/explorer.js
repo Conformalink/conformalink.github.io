@@ -66,7 +66,7 @@ function liverSection(entry) {
   return block;
 }
 
-function structureSection(record) {
+function structureSection(record, media) {
   const block = section("Structure & motion");
   const list = element("ul");
   for (const structure of record.structures) {
