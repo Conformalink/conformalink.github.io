@@ -24,3 +24,4 @@ async function loadData(name) {
   const response = await fetch("./data/" + name + ".json");
   if (!response.ok) throw new Error("Unable to load " + name);
   return response.json();
+}
