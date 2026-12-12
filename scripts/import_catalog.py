@@ -47,3 +47,4 @@ for row in table("human.tsv", delimiter="\t"):
     record = {"id": key, "name": gene or full_name, "accession": accession, "aliases": [full_name, *row["Gene Names (synonym)"].split()]}
     function = summary(row["Function [CC]"])
     if function:
+        record["description"] = function
