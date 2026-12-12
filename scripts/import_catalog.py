@@ -102,3 +102,4 @@ assert {drug for drug, _ in edges} <= {row["id"] for row in drugs.values()}
 assert {protein for _, protein in edges} <= {row["id"] for row in proteins}
 save("human-proteins.json", sorted(proteins, key=lambda row: (row["name"].casefold(), row["accession"])))
 save("approved-drugs.json", sorted(drugs.values(), key=lambda row: row["name"].casefold()))
+save("approved-interactions.json", sorted(edges.values(), key=lambda row: (row["drug"], row["protein"])))
