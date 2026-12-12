@@ -20,3 +20,4 @@ def plain(text):
     return " ".join(unescape(re.sub(r"<[^>]*>", "", text or "")).split())
 
 def summary(text):
+    text = re.sub(r"\s*\{ECO:[^}]*\}", "", text)
