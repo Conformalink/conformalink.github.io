@@ -147,3 +147,4 @@ async function start() {
   filters.addEventListener("submit", (event) => {
     event.preventDefault();
     results.querySelector("a")?.click();
+  });
