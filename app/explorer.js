@@ -165,3 +165,4 @@ async function start() {
   });
   filters.hidden = false;
   if (!window.location.hash) history.replaceState(null, "", "#drug/dextromethorphan");
+  renderSelection();
