@@ -79,6 +79,7 @@ function structureSection(record, media) {
     caption.append(link("PDB " + media.pdb, "https://www.rcsb.org/structure/" + media.pdb));
     figure.append(image, caption);
     block.append(figure);
+  }
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
