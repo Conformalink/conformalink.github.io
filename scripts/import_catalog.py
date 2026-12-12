@@ -60,3 +60,4 @@ for row in table("human.tsv", delimiter="\t"):
         for item in record["structures"]:
             structures.setdefault(item["id"], item)
         record["structures"] = list(structures.values())
+        record.update({field: value for field, value in existing.items() if field not in {"aliases", "structures"}})
