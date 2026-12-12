@@ -63,3 +63,4 @@ for row in table("human.tsv", delimiter="\t"):
         record.update({field: value for field, value in existing.items() if field not in {"aliases", "structures"}})
     proteins.append(record)
 
+primary = {(row["Ligand ID"], row["Target ID"]) for row in table("primary.csv", skip=1) if row["Target Species"] == "Human"}
