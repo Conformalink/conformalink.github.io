@@ -14,3 +14,4 @@
     const toggle = document.querySelector("#theme-toggle");
     apply();
     toggle.hidden = false;
+    toggle.addEventListener("click", () => {
