@@ -105,3 +105,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   label.className = "secondary";
   const source = record.type === "Protein" ? "https://www.uniprot.org/uniprotkb/" + record.accession + "/entry" : record.source;
   panel.append(label, heading, element("p", record.description), link("Reference record", source));
+  const relationships = section("Documented interactions");
