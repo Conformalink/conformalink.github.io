@@ -70,3 +70,4 @@ curated_drugs = {row["id"]: row for row in json_file("drugs.json")}
 curated_ligands = {"6953":"dextromethorphan", "5239":"acetaminophen", "407":"caffeine"}
 drugs = {}
 for row in table("ligands.csv", skip=1):
+    if row["Approved"].casefold() != "yes":
