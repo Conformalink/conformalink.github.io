@@ -47,3 +47,4 @@ function relationshipList(record, interactions, records) {
     list.append(item);
   }
   return list;
+}
