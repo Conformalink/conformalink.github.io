@@ -3,6 +3,7 @@ const kind = document.querySelector("#kind");
 const category = document.querySelector("#category");
 const results = document.querySelector("#results");
 const status = document.querySelector("#status");
+const more = document.querySelector("#show-more");
 const panel = document.querySelector("#record");
 
 function element(tag, text = "") {
