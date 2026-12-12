@@ -77,6 +77,7 @@ function structureSection(record, media) {
     image.height = 480;
     const caption = element("figcaption", media.caption + " ");
     caption.append(link("PDB " + media.pdb, "https://www.rcsb.org/structure/" + media.pdb));
+    figure.append(image, caption);
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
