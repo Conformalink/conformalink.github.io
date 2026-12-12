@@ -83,7 +83,7 @@ function structureSection(record, media) {
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
-    item.append(link(structure.label + " (" + structure.id + ")", "https://www.rcsb.org/3d-view/" + structure.id));
+    item.append(link(structure.label + " (" + structure.id + ")", structure.url ?? "https://www.rcsb.org/3d-view/" + structure.id));
     list.append(item);
   }
   block.append(list);
