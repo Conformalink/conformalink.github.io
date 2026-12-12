@@ -152,7 +152,7 @@ async function start() {
     const term = normalize(query.value);
     const ranked = [[], [], []];
     for (const [index, record] of entries.entries()) {
-      return (!kind.value || kind.value === record.type) &&
+      if (kind.value && kind.value !== record.type) continue;
         (!category.value || (record.type === "Drug" && liverTox[record.id]?.category === category.value)) &&
         fields.some((field) => normalize(field).includes(term));
     });
