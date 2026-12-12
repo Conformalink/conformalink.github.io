@@ -98,3 +98,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   panel.replaceChildren();
   panel.hidden = false;
   if (!record) {
+    panel.append(heading, element("p", "Choose a drug or protein from the results to see its evidence."));
