@@ -34,3 +34,4 @@
   .filters label:first-child { grid-column: 1 / -1; }
   .explorer-grid { grid-template-columns: minmax(0, 1fr); }
 }
+.explorer-intro .catalog-scope { font-size: .88rem; }
