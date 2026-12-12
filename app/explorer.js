@@ -167,3 +167,4 @@ async function start() {
   if (!window.location.hash) history.replaceState(null, "", "#drug/dextromethorphan");
   renderSelection();
 }
+
