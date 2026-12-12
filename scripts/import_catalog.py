@@ -96,3 +96,4 @@ for row in details:
     if key in edges and (not is_primary or edges[key]["relationship"] != "Has documented association with"):
         continue
     edges[key] = {"drug": drug, "protein": protein, "relationship": "Has primary target" if is_primary else "Has documented association with", "detail": "Guide to Pharmacology target: " + plain(row["Target"]) + ".", "source": "https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?objectId=" + target, "sourceLabel": "Guide to Pharmacology"}
+assert len({row["id"] for row in proteins}) == len(proteins)
