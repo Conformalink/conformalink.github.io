@@ -183,6 +183,7 @@ async function start() {
     results.querySelector("a")?.click();
   });
   function resetResults() {
+    visibleCount = pageSize;
   category.addEventListener("change", () => {
     if (category.value) kind.value = "Drug";
     renderResults();
