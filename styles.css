@@ -7,3 +7,4 @@
   --cobalt: #254cb5;
   --amber: #a97016;
 }
+:root[data-theme="dark"] {
