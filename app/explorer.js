@@ -46,3 +46,4 @@ function relationshipList(record, interactions, records) {
     item.append(title, evidence);
     list.append(item);
   }
+  return list;
