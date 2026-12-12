@@ -108,3 +108,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   const relationships = section("Documented interactions");
   relationships.append(relationshipList(record, interactions, records));
   panel.append(relationships);
+  if (record.type === "Drug") panel.append(liverSection(liverTox[record.id]));
