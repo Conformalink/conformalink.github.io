@@ -72,3 +72,4 @@ drugs = {}
 for row in table("ligands.csv", skip=1):
     if row["Approved"].casefold() != "yes":
         continue
+    ligand = row["Ligand ID"]
