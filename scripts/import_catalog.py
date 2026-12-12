@@ -19,3 +19,4 @@ def table(name, *, delimiter=",", skip=0):
 def plain(text):
     return " ".join(unescape(re.sub(r"<[^>]*>", "", text or "")).split())
 
+def summary(text):
