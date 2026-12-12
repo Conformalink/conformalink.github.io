@@ -13,3 +13,4 @@
   document.addEventListener("DOMContentLoaded", () => {
     const toggle = document.querySelector("#theme-toggle");
     apply();
+    toggle.hidden = false;
