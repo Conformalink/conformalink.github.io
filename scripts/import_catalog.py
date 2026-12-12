@@ -21,3 +21,4 @@ def plain(text):
 
 def summary(text):
     text = re.sub(r"\s*\{ECO:[^}]*\}", "", text)
+    text = plain(re.sub(r"^FUNCTION:\s*", "", text))
