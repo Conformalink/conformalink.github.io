@@ -82,3 +82,4 @@ for row in table("ligands.csv", skip=1):
     if row["Withdrawn"].casefold() == "yes":
         drug["withdrawn"] = True
     drugs[ligand] = drug
+
