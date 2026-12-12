@@ -94,3 +94,4 @@ for row in details:
     is_primary = (ligand, target) in primary
     key = (drug, protein)
     if key in edges and (not is_primary or edges[key]["relationship"] != "Has documented association with"):
+        continue
