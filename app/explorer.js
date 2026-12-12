@@ -29,3 +29,4 @@ async function loadData(name) {
 function section(title) {
   const block = element("section");
   block.append(element("h3", title));
+  return block;
