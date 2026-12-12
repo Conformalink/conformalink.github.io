@@ -96,3 +96,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
   heading.id = "record-title";
   heading.tabIndex = -1;
   panel.replaceChildren();
+  panel.hidden = false;
