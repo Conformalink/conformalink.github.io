@@ -55,3 +55,4 @@ for row in table("human.tsv", delimiter="\t"):
     if pdb:
         record["structureDirectory"] = "https://www.rcsb.org/uniprot/" + accession
     if existing:
+        record["aliases"] = list(dict.fromkeys([*record["aliases"], *existing.get("aliases", [])]))
