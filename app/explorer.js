@@ -158,6 +158,7 @@ async function start() {
       if (!term || fields.includes(term)) ranked[0].push(record);
       else if (fields.some((field) => field.startsWith(term))) ranked[1].push(record);
       else if (fields.some((field) => field.includes(term))) ranked[2].push(record);
+    }
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
       anchor.className = "result-link";
