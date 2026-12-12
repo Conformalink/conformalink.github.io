@@ -73,6 +73,7 @@ function structureSection(record, media) {
     const image = element("img");
     image.src = "../assets/structures/" + media.image + ".webp";
     image.alt = media.caption;
+    image.width = 720;
   const list = element("ul");
   for (const structure of record.structures) {
     const item = element("li");
