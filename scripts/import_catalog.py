@@ -68,3 +68,4 @@ details = table("approved_drug_detailed_interactions.csv", skip=1)
 clinical = {row["Ligand ID"]: plain(row["Clinical Use Comment"]) for row in details if row["Clinical Use Comment"]}
 curated_drugs = {row["id"]: row for row in json_file("drugs.json")}
 curated_ligands = {"6953":"dextromethorphan", "5239":"acetaminophen", "407":"caffeine"}
+drugs = {}
