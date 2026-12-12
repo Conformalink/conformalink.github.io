@@ -149,3 +149,4 @@ async function start() {
     results.querySelector("a")?.click();
   });
   query.addEventListener("input", renderResults);
+  category.addEventListener("change", () => {
