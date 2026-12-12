@@ -1,3 +1,4 @@
 """Generate static catalog snapshots from the source files in DATA-SOURCES.md."""
 import csv
 import json
+import re
