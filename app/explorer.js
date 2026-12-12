@@ -142,3 +142,4 @@ async function start() {
   function renderSelection(moveFocus = false) {
     renderResults();
     showRecord(records.get(window.location.hash), interactions, records, liverTox, moveFocus);
+  }
