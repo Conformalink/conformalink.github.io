@@ -39,3 +39,4 @@
 .record section > figure { margin-bottom: .85rem; }
 .record figure > img { display: block; max-width: 100%; height: auto; border-radius: .4rem; }
 .record figcaption { margin-top: .35rem; color: var(--muted); font-size: .88rem; }
+.record section > ul + a, .record section > ul + p { display: block; margin-top: .65rem; }
