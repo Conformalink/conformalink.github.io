@@ -102,3 +102,4 @@ function showRecord(record, interactions, records, liverTox, moveFocus) {
     return;
   }
   const label = element("p", record.type === "Protein" ? "Human protein · " + record.accession : "Drug");
+  label.className = "secondary";
