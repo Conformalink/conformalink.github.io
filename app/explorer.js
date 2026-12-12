@@ -131,3 +131,4 @@ async function start() {
     results.replaceChildren(...matching.map((record) => {
       const item = element("li");
       const anchor = link(record.name, recordHash(record));
+      anchor.className = "result-link";
